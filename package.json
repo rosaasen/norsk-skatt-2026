@@ -1,0 +1,12 @@
+{
+  "name": "norsk-skatt-2026",
+  "version": "1.0.0",
+  "description": "Verified Norwegian tax and duty rates for 2026 and 2027, with small JavaScript and Python helpers.",
+  "license": "MIT",
+  "main": "index.js",
+  "author": "ROSÅSEN AS",
+  "homepage": "https://rosaasen.github.io/",
+  "scripts": {
+    "test": "node tests/test_js.js"
+  }
+}

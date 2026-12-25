@@ -1,0 +1,234 @@
+{
+  "year": 2026,
+  "currency": "NOK",
+  "verified": "2026-12-25",
+  "status": "Vedtatte satser for inntektsåret 2026.",
+  "alminneligInntekt": {
+    "personer": 0.22,
+    "personerTiltakssone": 0.185,
+    "selskap": 0.22,
+    "finansskattepliktigeSelskap": 0.25,
+    "merknad": "Tiltakssonen (innsatssonen) er Finnmark og Nord-Troms: 18,5 % skatt på alminnelig inntekt for personer. Selskapsskatt 22 %."
+  },
+  "trinnskatt": {
+    "grunnlag": "personinntekt",
+    "beregning": "Satsene er marginale satser på inntekten i hvert trinn, fra innslagspunktet til neste innslagspunkt. De legges ikke oppå hverandre.",
+    "trinn": [
+      {
+        "trinn": 1,
+        "innslagspunkt": 226100,
+        "sats": 0.017
+      },
+      {
+        "trinn": 2,
+        "innslagspunkt": 318300,
+        "sats": 0.04
+      },
+      {
+        "trinn": 3,
+        "innslagspunkt": 725050,
+        "sats": 0.137
+      },
+      {
+        "trinn": 4,
+        "innslagspunkt": 980100,
+        "sats": 0.168
+      },
+      {
+        "trinn": 5,
+        "innslagspunkt": 1467200,
+        "sats": 0.178
+      }
+    ],
+    "tiltakssone": {
+      "saerskiltSatsTrinn3": null,
+      "avvikletFraInntektsaar": 2024,
+      "merknad": "Den særskilte lavere satsen på trinn 3 for skattytere i tiltakssonen i Finnmark og Nord-Troms ble avviklet fra og med inntektsåret 2024 (Skatte-ABC Z-2). For 2026 og 2027 gjelder de ordinære trinnskattsatsene også i tiltakssonen. Tiltakssonen gir 18,5 % skatt på alminnelig inntekt og særskilt fradrag."
+    }
+  },
+  "trygdeavgift": {
+    "lonn": 0.076,
+    "naering": 0.108,
+    "pensjon": 0.051,
+    "fiskeFangstBarnepass": 0.076,
+    "nedreGrense": 99650,
+    "opptrappingssats": 0.25,
+    "merknad": "Ingen trygdeavgift når personinntekten er høyst 99 650 kr. Over grensen er avgiften det laveste av sats × personinntekt og 25 % av personinntekten over 99 650 kr. Satsen for fiske, fangst og barnepass i eget hjem er oppgitt, men er ikke et eget valg i beregningsfunksjonene."
+  },
+  "personfradrag": {
+    "klasse1": 114540
+  },
+  "minstefradrag": {
+    "lonn": {
+      "sats": 0.46,
+      "ovreGrense": 95700
+    },
+    "pensjon": {
+      "sats": 0.4,
+      "ovreGrense": 75400
+    },
+    "nedreGrense": null,
+    "merknad": "Ingen nedre grense: minstefradraget er satsen fra første krone, begrenset oppad. Næringsinntekt gir ikke minstefradrag."
+  },
+  "tiltakssone": {
+    "omrade": "Finnmark og Nord-Troms (Karlsøy, Storfjord, Kåfjord, Skjervøy, Nordreisa, Kvænangen og Lyngen)",
+    "skattAlminneligInntekt": 0.185,
+    "saerskiltFradrag": 45000,
+    "merknad": "Særskilt fradrag (Finnmarksfradrag) er 45 000 kr i 2026 og 2027. calculateInntektsskatt trekker det fra alminnelig inntekt når tiltakssone er satt."
+  },
+  "utbytte": {
+    "oppjusteringsfaktor": 1.72,
+    "skattesats": 0.22,
+    "effektivSats": 0.3784,
+    "effektivSatsInkludertSelskapsskatt": 0.515,
+    "merknad": "Skattepliktig utbytte etter skjermingsfradrag multipliseres med 1,72 og skattlegges med 22 %. Effektiv sats 22 % × 1,72 = 37,84 %. Tabellen oppgir 37,8 % avrundet. Skjermingsrenten for 2026 fastsettes i januar 2027 og er ikke bekreftet; skjermingsfradrag må derfor oppgis som beløp."
+  },
+  "grunnbelop": {
+    "enG": 136549,
+    "seksG": 819294,
+    "gjelderFra": "2026-05-01",
+    "bekreftet": true,
+    "merknad": "1G = 136 549 kr fra 01.05.2026. 6G = 819 294 kr."
+  },
+  "arbeidsgiveravgift": {
+    "soner": {
+      "I": {
+        "ordinaer": 0.141,
+        "landbrukOgFiske": 0.141
+      },
+      "Ia": {
+        "ordinaer": 0.141,
+        "redusertInnenforFribelop": 0.106,
+        "landbrukOgFiske": 0.106
+      },
+      "II": {
+        "ordinaer": 0.106,
+        "landbrukOgFiske": 0.106
+      },
+      "III": {
+        "ordinaer": 0.064,
+        "landbrukOgFiske": 0.064
+      },
+      "IV": {
+        "ordinaer": 0.051,
+        "landbrukOgFiske": 0.051
+      },
+      "IVa": {
+        "ordinaer": 0.079,
+        "landbrukOgFiske": 0.051
+      },
+      "V": {
+        "ordinaer": 0,
+        "landbrukOgFiske": 0
+      }
+    },
+    "fribelopSoneIa": 850000,
+    "merknad": "I sone Ia betaler ordinære næringer 10,6 % inntil differansen mot 14,1 % er lik fribeløpet 850 000 kr per foretak, deretter 14,1 %. calculateArbeidsgiveravgift bruker ordinær sats, og for sone Ia fribeløpsordningen for ett foretak med hele fribeløpet ubrukt. Landbruk og fiske i sone Ia og IVa har egne satser og beregnes ikke av funksjonen. Sektorunntak og foretak i økonomiske vanskeligheter er ikke modellert."
+  },
+  "merverdiavgift": {
+    "alminnelig": 0.25,
+    "naeringsmidler": 0.15,
+    "lav": 0.12,
+    "registreringsgrense": 50000,
+    "registreringsgrenseVeldedige": 140000,
+    "merknad": "Satsene 25 %, 15 % og 12 % er like i 2026 og 2027 etter Avgiftssatser 2027 (08.12.2026). Lav sats gjelder blant annet persontransport, overnatting og kinobilletter. Registreringsgrensen er 50 000 kr; ingen endring av grensen er funnet i budsjettenigheten for 2027. Mva-fritaket for elbiler får lavere beløpsgrense i 2027 (300 000 til 150 000 kr), men det endrer ikke satsene."
+  },
+  "skattefradragPensjon": {
+    "maksimaltBelop": 39100,
+    "nedtrappingTrinn1": {
+      "innslagspunkt": 294200,
+      "sats": 0.191
+    },
+    "nedtrappingTrinn2": {
+      "innslagspunkt": 437100,
+      "sats": 0.06
+    },
+    "merknad": "Satsene er oppgitt for oppslag. calculateInntektsskatt trekker ikke skattefradraget for pensjonsinntekt, fordi det bare gjelder visse pensjoner (blant annet alderspensjon og AFP)."
+  },
+  "kilder": {
+    "skattesatser": {
+      "title": "Skattesatser 2027, Finansdepartementet",
+      "url": "https://www.regjeringen.no/id3173438/",
+      "published": "2026-12-08",
+      "verified": "2026-12-25"
+    },
+    "avgiftssatser": {
+      "title": "Avgiftssatser 2027, Finansdepartementet",
+      "url": "https://www.regjeringen.no/id3173439/",
+      "published": "2026-12-08",
+      "verified": "2026-12-25"
+    },
+    "regelendringer2027": {
+      "title": "Endringer i lover og regler fra 1. januar 2027, Finansdepartementet",
+      "url": "https://www.regjeringen.no/id3197601/",
+      "published": "2026-12-18",
+      "verified": "2026-12-25"
+    },
+    "skattevedtak2026": {
+      "title": "Stortingets skattevedtak for inntektsåret 2026, Lovdata",
+      "url": "https://lovdata.no/forskrift/2025-12-18-2747/",
+      "verified": "2026-12-25"
+    },
+    "trinnskatt": {
+      "title": "Trinnskatt, Skatteetaten",
+      "url": "https://www.skatteetaten.no/satser/trinnskatt/",
+      "verified": "2026-12-25"
+    },
+    "skatteAbcZ2": {
+      "title": "Skatte-ABC Z-2 Skatte- og avgiftssatser, Skatteetaten, publisert 26.06.2026",
+      "url": "https://oppslag.rettskilder.skatteetaten.no/rettskilder2/type/handboker/skatte-abc/gjeldende/skatteabc-Z-2",
+      "published": "2026-06-26",
+      "verified": "2026-12-25"
+    },
+    "trygdeavgift": {
+      "title": "Trygdeavgift, Skatteetaten",
+      "url": "https://www.skatteetaten.no/satser/trygdeavgift/",
+      "verified": "2026-12-25"
+    },
+    "personfradrag": {
+      "title": "Personfradrag, Skatteetaten",
+      "url": "https://www.skatteetaten.no/satser/personfradrag/",
+      "verified": "2026-12-25"
+    },
+    "minstefradrag": {
+      "title": "Minstefradrag, Skatteetaten",
+      "url": "https://www.skatteetaten.no/satser/minstefradrag/",
+      "verified": "2026-12-25"
+    },
+    "minstefradragLov": {
+      "title": "Skatteloven § 6-32, Lovdata",
+      "url": "https://lovdata.no/lov/1999-03-26-14/%C2%A76-32",
+      "verified": "2026-12-25"
+    },
+    "utbytte": {
+      "title": "Faktor for oppjustering av utbytte, Skatteetaten",
+      "url": "https://www.skatteetaten.no/eksempler/faktor-for-oppjustering-av-gevinsttap-eller-utbytte-pa-aksjer/",
+      "verified": "2026-12-25"
+    },
+    "arbeidsgiveravgift": {
+      "title": "Arbeidsgiveravgift, Skatteetaten",
+      "url": "https://www.skatteetaten.no/satser/arbeidsgiveravgift/",
+      "verified": "2026-12-25"
+    },
+    "fribelop": {
+      "title": "Fribeløp for arbeidsgiver, Skatteetaten",
+      "url": "https://www.skatteetaten.no/bedrift-og-organisasjon/arbeidsgiver/arbeidsgiveravgift/soner-beregningskoder-og-satser-for-arbeidsgiveravgift/avgiftssatser-og-beregning/fribelop-for-arbeidsgiver/",
+      "verified": "2026-12-25"
+    },
+    "mva": {
+      "title": "Merverdiavgift, Skatteetaten",
+      "url": "https://www.skatteetaten.no/satser/merverdiavgift/",
+      "verified": "2026-12-25"
+    },
+    "mvaRegistrering": {
+      "title": "Skal jeg registrere virksomheten i Merverdiavgiftsregisteret?, Skatteetaten",
+      "url": "https://www.skatteetaten.no/bedrift-og-organisasjon/avgifter/mva/registrere/skal-jeg-registrere/",
+      "verified": "2026-12-25"
+    },
+    "grunnbelop": {
+      "title": "Grunnbeløpet i folketrygden, Nav",
+      "url": "https://www.nav.no/grunnbelopet",
+      "verified": "2026-12-25"
+    }
+  }
+}

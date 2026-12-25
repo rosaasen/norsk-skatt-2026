@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# os and editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# logs and local env
+*.log
+.env
+.env.*
