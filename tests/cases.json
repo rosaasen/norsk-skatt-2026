@@ -1,0 +1,1077 @@
+{
+  "tolerance": 1e-06,
+  "cases": [
+    {
+      "id": "lonn-0-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        0,
+        2026
+      ],
+      "note": "0 kr",
+      "expected": {
+        "minstefradrag": 0.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 0.0,
+        "totalSkatt": 0.0,
+        "netto": 0.0,
+        "effektivSats": 0.0
+      }
+    },
+    {
+      "id": "lonn-0-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        0,
+        2027
+      ],
+      "note": "0 kr",
+      "expected": {
+        "minstefradrag": 0.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 0.0,
+        "totalSkatt": 0.0,
+        "netto": 0.0,
+        "effektivSats": 0.0
+      }
+    },
+    {
+      "id": "lonn-under-nedre-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        80000,
+        2026
+      ],
+      "note": "under nedre grense trygdeavgift",
+      "expected": {
+        "minstefradrag": 36800.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 0.0,
+        "totalSkatt": 0.0,
+        "netto": 80000.0,
+        "effektivSats": 0.0
+      }
+    },
+    {
+      "id": "lonn-nedre-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        99650,
+        2027
+      ],
+      "note": "på nedre grense",
+      "expected": {
+        "minstefradrag": 45839.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 0.0,
+        "totalSkatt": 0.0,
+        "netto": 99650.0,
+        "effektivSats": 0.0
+      }
+    },
+    {
+      "id": "lonn-opptrapping-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        105000,
+        2026
+      ],
+      "note": "opptrapping 25 %",
+      "expected": {
+        "minstefradrag": 48300.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 1337.5,
+        "totalSkatt": 1337.5,
+        "netto": 103662.5,
+        "effektivSats": 0.012738095238095238
+      }
+    },
+    {
+      "id": "lonn-opptrapping-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        110000,
+        2027
+      ],
+      "note": "opptrapping 25 %",
+      "expected": {
+        "minstefradrag": 50600.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 2587.5,
+        "totalSkatt": 2587.5,
+        "netto": 107412.5,
+        "effektivSats": 0.02352272727272727
+      }
+    },
+    {
+      "id": "lonn-under-personfradrag-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        180000,
+        2026
+      ],
+      "note": "alminnelig inntekt 0 etter fradrag",
+      "expected": {
+        "minstefradrag": 82800.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 13680.0,
+        "totalSkatt": 13680.0,
+        "netto": 166320.0,
+        "effektivSats": 0.076
+      }
+    },
+    {
+      "id": "minst-over-maks-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        250000,
+        2026
+      ],
+      "note": "minstefradrag på øvre grense, trinn 1",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 39760.0,
+        "skattAlminneligInntekt": 8747.2,
+        "trinnskatt": 406.3,
+        "trygdeavgift": 19000.0,
+        "totalSkatt": 28153.5,
+        "netto": 221846.5,
+        "effektivSats": 0.112614
+      }
+    },
+    {
+      "id": "minst-over-maks-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        300000,
+        2027
+      ],
+      "note": "minstefradrag på øvre grense",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 79295.0,
+        "skattAlminneligInntekt": 17444.9,
+        "trinnskatt": 1102.45,
+        "trygdeavgift": 22500.0,
+        "totalSkatt": 41047.35,
+        "netto": 258952.65,
+        "effektivSats": 0.1368245
+      }
+    },
+    {
+      "id": "minst-under-maks-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        150000,
+        2026
+      ],
+      "note": "minstefradrag 46 % under tak",
+      "expected": {
+        "minstefradrag": 69000.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 0.0,
+        "skattAlminneligInntekt": 0.0,
+        "trinnskatt": 0.0,
+        "trygdeavgift": 11400.0,
+        "totalSkatt": 11400.0,
+        "netto": 138600.0,
+        "effektivSats": 0.076
+      }
+    },
+    {
+      "id": "trinn1-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        250000,
+        2026
+      ],
+      "note": "trinn 1",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 39760.0,
+        "skattAlminneligInntekt": 8747.2,
+        "trinnskatt": 406.3,
+        "trygdeavgift": 19000.0,
+        "totalSkatt": 28153.5,
+        "netto": 221846.5,
+        "effektivSats": 0.112614
+      }
+    },
+    {
+      "id": "trinnskatt-trinn1-2026",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        250000,
+        2026
+      ],
+      "note": "bare trinnskatt trinn 1",
+      "expected": 406.3
+    },
+    {
+      "id": "trinn2-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        400000,
+        2026
+      ],
+      "note": "trinn 2",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 189760.0,
+        "skattAlminneligInntekt": 41747.2,
+        "trinnskatt": 4835.4,
+        "trygdeavgift": 30400.0,
+        "totalSkatt": 76982.6,
+        "netto": 323017.4,
+        "effektivSats": 0.1924565
+      }
+    },
+    {
+      "id": "trinnskatt-trinn2-2026",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        400000,
+        2026
+      ],
+      "note": "bare trinnskatt trinn 2",
+      "expected": 4835.4
+    },
+    {
+      "id": "trinn3-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        800000,
+        2026
+      ],
+      "note": "trinn 3",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 589760.0,
+        "skattAlminneligInntekt": 129747.2,
+        "trinnskatt": 28105.55,
+        "trygdeavgift": 60800.0,
+        "totalSkatt": 218652.75,
+        "netto": 581347.25,
+        "effektivSats": 0.2733159375
+      }
+    },
+    {
+      "id": "trinnskatt-trinn3-2026",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        800000,
+        2026
+      ],
+      "note": "bare trinnskatt trinn 3",
+      "expected": 28105.55
+    },
+    {
+      "id": "trinn4-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        1100000,
+        2026
+      ],
+      "note": "trinn 4",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 889760.0,
+        "skattAlminneligInntekt": 195747.2,
+        "trinnskatt": 72922.45,
+        "trygdeavgift": 83600.0,
+        "totalSkatt": 352269.65,
+        "netto": 747730.35,
+        "effektivSats": 0.3202451363636364
+      }
+    },
+    {
+      "id": "trinnskatt-trinn4-2026",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        1100000,
+        2026
+      ],
+      "note": "bare trinnskatt trinn 4",
+      "expected": 72922.45
+    },
+    {
+      "id": "trinn5-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        1600000,
+        2026
+      ],
+      "note": "trinn 5",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 1389760.0,
+        "skattAlminneligInntekt": 305747.2,
+        "trinnskatt": 158250.45,
+        "trygdeavgift": 121600.0,
+        "totalSkatt": 585597.65,
+        "netto": 1014402.35,
+        "effektivSats": 0.36599853125
+      }
+    },
+    {
+      "id": "trinnskatt-trinn5-2026",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        1600000,
+        2026
+      ],
+      "note": "bare trinnskatt trinn 5",
+      "expected": 158250.45
+    },
+    {
+      "id": "trinn1-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        260000,
+        2027
+      ],
+      "note": "trinn 1",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 39295.0,
+        "skattAlminneligInntekt": 8644.9,
+        "trinnskatt": 422.45,
+        "trygdeavgift": 19500.0,
+        "totalSkatt": 28567.35,
+        "netto": 231432.65,
+        "effektivSats": 0.10987442307692308
+      }
+    },
+    {
+      "id": "trinnskatt-trinn1-2027",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        260000,
+        2027
+      ],
+      "note": "bare trinnskatt trinn 1",
+      "expected": 422.45
+    },
+    {
+      "id": "trinn2-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        420000,
+        2027
+      ],
+      "note": "trinn 2",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 199295.0,
+        "skattAlminneligInntekt": 43844.9,
+        "trinnskatt": 5188.3,
+        "trygdeavgift": 31500.0,
+        "totalSkatt": 80533.2,
+        "netto": 339466.8,
+        "effektivSats": 0.1917457142857143
+      }
+    },
+    {
+      "id": "trinnskatt-trinn2-2027",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        420000,
+        2027
+      ],
+      "note": "bare trinnskatt trinn 2",
+      "expected": 5188.3
+    },
+    {
+      "id": "trinn3-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        820000,
+        2027
+      ],
+      "note": "trinn 3",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 599295.0,
+        "skattAlminneligInntekt": 131844.9,
+        "trinnskatt": 27585.45,
+        "trygdeavgift": 61500.0,
+        "totalSkatt": 220930.35,
+        "netto": 599069.65,
+        "effektivSats": 0.26942725609756096
+      }
+    },
+    {
+      "id": "trinnskatt-trinn3-2027",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        820000,
+        2027
+      ],
+      "note": "bare trinnskatt trinn 3",
+      "expected": 27585.45
+    },
+    {
+      "id": "trinn4-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        1200000,
+        2027
+      ],
+      "note": "trinn 4",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 979295.0,
+        "skattAlminneligInntekt": 215444.9,
+        "trinnskatt": 85427.85,
+        "trygdeavgift": 90000.0,
+        "totalSkatt": 390872.75,
+        "netto": 809127.25,
+        "effektivSats": 0.32572729166666664
+      }
+    },
+    {
+      "id": "trinnskatt-trinn4-2027",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        1200000,
+        2027
+      ],
+      "note": "bare trinnskatt trinn 4",
+      "expected": 85427.85
+    },
+    {
+      "id": "trinn5-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        1700000,
+        2027
+      ],
+      "note": "trinn 5",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 1479295.0,
+        "skattAlminneligInntekt": 325444.9,
+        "trinnskatt": 171668.85,
+        "trygdeavgift": 127500.0,
+        "totalSkatt": 624613.75,
+        "netto": 1075386.25,
+        "effektivSats": 0.36741985294117646
+      }
+    },
+    {
+      "id": "trinnskatt-trinn5-2027",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        1700000,
+        2027
+      ],
+      "note": "bare trinnskatt trinn 5",
+      "expected": 171668.85
+    },
+    {
+      "id": "tiltak-trinn3-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        800000,
+        2026,
+        {
+          "tiltakssone": true
+        }
+      ],
+      "note": "tiltakssone 18,5 % + særskilt fradrag, trinn 3 ordinær",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 45000.0,
+        "alminneligInntekt": 544760.0,
+        "skattAlminneligInntekt": 100780.6,
+        "trinnskatt": 28105.55,
+        "trygdeavgift": 60800.0,
+        "totalSkatt": 189686.15,
+        "netto": 610313.85,
+        "effektivSats": 0.2371076875
+      }
+    },
+    {
+      "id": "tiltak-trinn3-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        820000,
+        2027,
+        {
+          "tiltakssone": true
+        }
+      ],
+      "note": "tiltakssone 2027",
+      "expected": {
+        "minstefradrag": 99550.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 45000.0,
+        "alminneligInntekt": 554295.0,
+        "skattAlminneligInntekt": 102544.575,
+        "trinnskatt": 27585.45,
+        "trygdeavgift": 61500.0,
+        "totalSkatt": 191630.025,
+        "netto": 628369.975,
+        "effektivSats": 0.2336951524390244
+      }
+    },
+    {
+      "id": "tiltak-trinnskatt-2026",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        800000,
+        2026,
+        {
+          "tiltakssone": true
+        }
+      ],
+      "note": "tiltakssone endrer ikke trinnskatt fra 2024",
+      "expected": 28105.55
+    },
+    {
+      "id": "naering-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        500000,
+        2026,
+        {
+          "type": "naering"
+        }
+      ],
+      "note": "ENK/næring",
+      "expected": {
+        "minstefradrag": 0.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 385460.0,
+        "skattAlminneligInntekt": 84801.2,
+        "trinnskatt": 8835.4,
+        "trygdeavgift": 54000.0,
+        "totalSkatt": 147636.6,
+        "netto": 352363.4,
+        "effektivSats": 0.2952732
+      }
+    },
+    {
+      "id": "naering-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        500000,
+        2027,
+        {
+          "type": "naering"
+        }
+      ],
+      "note": "ENK/næring 2027",
+      "expected": {
+        "minstefradrag": 0.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 378845.0,
+        "skattAlminneligInntekt": 83345.9,
+        "trinnskatt": 8388.3,
+        "trygdeavgift": 53500.0,
+        "totalSkatt": 145234.2,
+        "netto": 354765.8,
+        "effektivSats": 0.2904684
+      }
+    },
+    {
+      "id": "naering-opptrapping-2026",
+      "fn": "calculateTrygdeavgift",
+      "args": [
+        105000,
+        2026,
+        {
+          "type": "naering"
+        }
+      ],
+      "note": "næring i opptrapping",
+      "expected": 1337.5
+    },
+    {
+      "id": "pensjon-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        350000,
+        2026,
+        {
+          "type": "pensjon"
+        }
+      ],
+      "note": "pensjon uten skattefradrag for pensjon",
+      "expected": {
+        "minstefradrag": 75400.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 160060.0,
+        "skattAlminneligInntekt": 35213.2,
+        "trinnskatt": 2835.4,
+        "trygdeavgift": 17850.0,
+        "totalSkatt": 55898.6,
+        "netto": 294101.4,
+        "effektivSats": 0.15971028571428572
+      }
+    },
+    {
+      "id": "pensjon-2027",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        350000,
+        2027,
+        {
+          "type": "pensjon"
+        }
+      ],
+      "note": "pensjon 2027",
+      "expected": {
+        "minstefradrag": 77950.0,
+        "personfradrag": 121155.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 150895.0,
+        "skattAlminneligInntekt": 33196.9,
+        "trinnskatt": 2388.3,
+        "trygdeavgift": 17850.0,
+        "totalSkatt": 53435.2,
+        "netto": 296564.8,
+        "effektivSats": 0.152672
+      }
+    },
+    {
+      "id": "pensjon-under-nedre-2026",
+      "fn": "calculateTrygdeavgift",
+      "args": [
+        90000,
+        2026,
+        {
+          "type": "pensjon"
+        }
+      ],
+      "note": "",
+      "expected": 0.0
+    },
+    {
+      "id": "andre-fradrag-2026",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        600000,
+        2026,
+        {
+          "andreFradrag": 20000
+        }
+      ],
+      "note": "andre fradrag",
+      "expected": {
+        "minstefradrag": 95700.0,
+        "personfradrag": 114540.0,
+        "saerskiltFradrag": 0.0,
+        "alminneligInntekt": 369760.0,
+        "skattAlminneligInntekt": 81347.2,
+        "trinnskatt": 12835.4,
+        "trygdeavgift": 45600.0,
+        "totalSkatt": 139782.6,
+        "netto": 460217.4,
+        "effektivSats": 0.232971
+      }
+    },
+    {
+      "id": "utbytte-2026",
+      "fn": "calculateUtbytteskatt",
+      "args": [
+        100000,
+        2026
+      ],
+      "note": "uten skjerming",
+      "expected": {
+        "skattepliktigUtbytte": 100000.0,
+        "oppjustertUtbytte": 172000.0,
+        "skatt": 37840.0,
+        "netto": 62160.0,
+        "effektivSats": 0.3784
+      }
+    },
+    {
+      "id": "utbytte-2027",
+      "fn": "calculateUtbytteskatt",
+      "args": [
+        100000,
+        2027
+      ],
+      "note": "",
+      "expected": {
+        "skattepliktigUtbytte": 100000.0,
+        "oppjustertUtbytte": 172000.0,
+        "skatt": 37840.0,
+        "netto": 62160.0,
+        "effektivSats": 0.3784
+      }
+    },
+    {
+      "id": "utbytte-skjerming-2026",
+      "fn": "calculateUtbytteskatt",
+      "args": [
+        100000,
+        2026,
+        {
+          "skjermingsfradrag": 10000
+        }
+      ],
+      "note": "med skjermingsfradrag",
+      "expected": {
+        "skattepliktigUtbytte": 90000.0,
+        "oppjustertUtbytte": 154800.0,
+        "skatt": 34056.0,
+        "netto": 65944.0,
+        "effektivSats": 0.34056
+      }
+    },
+    {
+      "id": "utbytte-skjerming-over-2027",
+      "fn": "calculateUtbytteskatt",
+      "args": [
+        5000,
+        2027,
+        {
+          "skjermingsfradrag": 8000
+        }
+      ],
+      "note": "skjerming større enn utbytte",
+      "expected": {
+        "skattepliktigUtbytte": 0.0,
+        "oppjustertUtbytte": 0.0,
+        "skatt": 0.0,
+        "netto": 5000.0,
+        "effektivSats": 0.0
+      }
+    },
+    {
+      "id": "utbytte-0",
+      "fn": "calculateUtbytteskatt",
+      "args": [
+        0,
+        2026
+      ],
+      "note": "",
+      "expected": {
+        "skattepliktigUtbytte": 0.0,
+        "oppjustertUtbytte": 0.0,
+        "skatt": 0.0,
+        "netto": 0.0,
+        "effektivSats": 0.0
+      }
+    },
+    {
+      "id": "aga-I-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        500000,
+        2026,
+        {
+          "sone": "I"
+        }
+      ],
+      "note": "",
+      "expected": 70500.0
+    },
+    {
+      "id": "aga-II-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        500000,
+        2026,
+        {
+          "sone": "II"
+        }
+      ],
+      "note": "",
+      "expected": 53000.0
+    },
+    {
+      "id": "aga-III-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        500000,
+        2026,
+        {
+          "sone": "III"
+        }
+      ],
+      "note": "",
+      "expected": 32000.0
+    },
+    {
+      "id": "aga-IV-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        500000,
+        2026,
+        {
+          "sone": "IV"
+        }
+      ],
+      "note": "",
+      "expected": 25500.0
+    },
+    {
+      "id": "aga-IVa-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        500000,
+        2026,
+        {
+          "sone": "IVa"
+        }
+      ],
+      "note": "",
+      "expected": 39500.0
+    },
+    {
+      "id": "aga-V-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        500000,
+        2026,
+        {
+          "sone": "V"
+        }
+      ],
+      "note": "",
+      "expected": 0.0
+    },
+    {
+      "id": "aga-Ia-under-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        1000000,
+        2026,
+        {
+          "sone": "Ia"
+        }
+      ],
+      "note": "innenfor fribeløp",
+      "expected": 106000.0
+    },
+    {
+      "id": "aga-Ia-over-2027",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        30000000,
+        2027,
+        {
+          "sone": "Ia"
+        }
+      ],
+      "note": "over fribeløpsgrensen",
+      "expected": 3380000.0
+    },
+    {
+      "id": "aga-Ia-grense-2026",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        24285714.285714284,
+        2026,
+        {
+          "sone": "Ia"
+        }
+      ],
+      "note": "på fribeløpsgrensen",
+      "expected": 2574285.714285714
+    },
+    {
+      "id": "aga-V-2027",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        800000,
+        2027,
+        {
+          "sone": "V"
+        }
+      ],
+      "note": "",
+      "expected": 0.0
+    },
+    {
+      "id": "load-2026",
+      "fn": "loadRates",
+      "args": [
+        2026
+      ],
+      "note": "",
+      "expected": {
+        "year": 2026
+      },
+      "pathExpected": {
+        "personfradrag.klasse1": 114540,
+        "grunnbelop.enG": 136549
+      }
+    },
+    {
+      "id": "load-2027",
+      "fn": "loadRates",
+      "args": [
+        2027
+      ],
+      "note": "",
+      "expected": {
+        "year": 2027
+      },
+      "pathExpected": {
+        "personfradrag.klasse1": 121155,
+        "grunnbelop.bekreftet": false
+      }
+    },
+    {
+      "id": "ukjent-aar",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        100000,
+        2025
+      ],
+      "note": "",
+      "error": "Ukjent inntektsår"
+    },
+    {
+      "id": "ukjent-aar-2028",
+      "fn": "calculateTrinnskatt",
+      "args": [
+        100000,
+        2028
+      ],
+      "note": "",
+      "error": "Ukjent inntektsår"
+    },
+    {
+      "id": "negativ-inntekt",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        -1,
+        2026
+      ],
+      "note": "",
+      "error": "kan ikke være negativ"
+    },
+    {
+      "id": "negativ-trygd",
+      "fn": "calculateTrygdeavgift",
+      "args": [
+        -5,
+        2027
+      ],
+      "note": "",
+      "error": "kan ikke være negativ"
+    },
+    {
+      "id": "negativ-utbytte",
+      "fn": "calculateUtbytteskatt",
+      "args": [
+        -10,
+        2026
+      ],
+      "note": "",
+      "error": "kan ikke være negativ"
+    },
+    {
+      "id": "negativ-aga",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        -1,
+        2026
+      ],
+      "note": "",
+      "error": "kan ikke være negativ"
+    },
+    {
+      "id": "ukjent-type",
+      "fn": "calculateTrygdeavgift",
+      "args": [
+        200000,
+        2026,
+        {
+          "type": "kapital"
+        }
+      ],
+      "note": "",
+      "error": "Ukjent type"
+    },
+    {
+      "id": "ukjent-type-inntekt",
+      "fn": "calculateInntektsskatt",
+      "args": [
+        200000,
+        2027,
+        {
+          "type": "kapital"
+        }
+      ],
+      "note": "",
+      "error": "Ukjent type"
+    },
+    {
+      "id": "ukjent-sone",
+      "fn": "calculateArbeidsgiveravgift",
+      "args": [
+        200000,
+        2026,
+        {
+          "sone": "VI"
+        }
+      ],
+      "note": "",
+      "error": "Ukjent sone"
+    }
+  ]
+}
